@@ -1,0 +1,25 @@
+.container {
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  border-top: 1px solid #eee;
+}
+.input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+.send {
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: #045de9;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+.send:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
